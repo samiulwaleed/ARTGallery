@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>About the Artist – Your Name Studio</title>
+    <meta
+      name="description"
+      content="Learn about Your Name, a contemporary artist creating paintings, prints, and digital works inspired by light, memory, and quiet drama."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="about">
+    <div class="page">
+      <header class="site-header" aria-label="Main">
+        <div class="site-header-inner">
+          <a href="index.html" class="logo">Your Name Studio</a>
+          <nav class="site-nav" data-site-nav aria-label="Primary">
+            <a href="shop.html">Shop</a>
+            <a href="collections.html">Collections</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Commissions</a>
+            <a href="faq.html">FAQ</a>
+          </nav>
+          <div class="header-actions">
+            <a href="cart.html" class="cart-link" aria-label="View cart">
+              <span aria-hidden="true">🛒</span>
+              <span class="cart-count" data-cart-count></span>
+            </a>
+            <button
+              class="header-toggle"
+              type="button"
+              aria-label="Toggle navigation"
+              data-header-toggle
+            >
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="page-main">
+        <div class="container">
+          <header class="section-header">
+            <div>
+              <div class="eyebrow">About</div>
+              <h1 class="section-title">Your Name</h1>
+            </div>
+          </header>
+
+          <section class="section two-column">
+            <div class="prose">
+              <h2>Artist statement</h2>
+              <p>
+                I paint the quiet moments that most people scroll past—the way streetlights pool
+                on wet asphalt, the glow of a single window at midnight, the muted chaos of a city
+                after rain.
+              </p>
+              <p>
+                My work sits somewhere between film still and memory. Each painting and print is
+                built in translucent layers, letting light move through the surface rather than
+                simply sit on top of it.
+              </p>
+
+              <h2>Materials & process</h2>
+              <p>
+                Originals are created with archival acrylics and oils on canvas or panel, finished
+                with UV-protective varnish and wired, ready to hang. Prints are produced as
+                giclées on museum-grade paper in small, hand-signed editions.
+              </p>
+              <p>
+                Digital works are drawn and painted on a tablet, then calibrated for print so that
+                you can frame them at home without guesswork.
+              </p>
+
+              <h2>Exhibitions & collectors</h2>
+              <p>
+                Recent work has been collected in the United States, Europe, and the Middle East,
+                with exhibitions in small galleries and online shows. Selected press and
+                exhibitions can be provided on request.
+              </p>
+            </div>
+            <div class="prose">
+              <h2>Commissions</h2>
+              <p>
+                I take on a small number of commissions each year for collectors who want a piece
+                made for a specific room, story, or memory.
+              </p>
+              <p>
+                We begin with a short call and shared moodboard, then I’ll propose 1–2 directions
+                with sketches and palette tests before moving to final work.
+              </p>
+              <p class="mt-md">
+                <a href="contact.html" class="btn btn-secondary">Request a commission</a>
+              </p>
+
+              <h2>Studio notes</h2>
+              <p>
+                New work is released to email subscribers first, then to social media. If you’d
+                like early access to originals and small-batch prints, join the list below.
+              </p>
+              <form class="form-grid" action="#" method="post" onsubmit="event.preventDefault(); showToast('Subscribed – thank you.');">
+                <div class="form-row">
+                  <label for="about-news-email">Email address</label>
+                  <input
+                    type="email"
+                    id="about-news-email"
+                    name="email"
+                    required
+                    autocomplete="email"
+                  />
+                </div>
+                <button class="btn btn-primary" type="submit">Join studio list</button>
+              </form>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-top">
+            <div>
+              <div class="logo">Your Name Studio</div>
+              <p class="mt-sm muted">
+                Contemporary paintings, prints, and digital work for collectors and quiet
+                maximalists.
+              </p>
+            </div>
+            <nav class="footer-nav" aria-label="Footer">
+              <a href="shop.html">Shop</a>
+              <a href="collections.html">Collections</a>
+              <a href="about.html">About</a>
+              <a href="contact.html">Contact</a>
+              <a href="faq.html">FAQ</a>
+              <a href="policies.html#shipping">Shipping</a>
+              <a href="policies.html#returns">Returns</a>
+              <a href="policies.html#privacy">Privacy</a>
+            </nav>
+          </div>
+          <div class="footer-bottom">
+            <span>© <span id="year"></span> Your Name Studio. All rights reserved.</span>
+            <span>Prices in PKR · Secure checkout via your chosen provider.</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
+

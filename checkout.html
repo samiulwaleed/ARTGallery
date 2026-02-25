@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Checkout – Your Name Studio</title>
+    <meta
+      name="description"
+      content="Enter your details to complete your artwork purchase."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="checkout">
+    <div class="page">
+      <header class="site-header" aria-label="Main">
+        <div class="site-header-inner">
+          <a href="index.html" class="logo">Your Name Studio</a>
+          <nav class="site-nav" data-site-nav aria-label="Primary">
+            <a href="shop.html">Shop</a>
+            <a href="collections.html">Collections</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Commissions</a>
+            <a href="faq.html">FAQ</a>
+          </nav>
+          <div class="header-actions">
+            <a href="cart.html" class="cart-link" aria-label="View cart">
+              <span aria-hidden="true">🛒</span>
+              <span class="cart-count" data-cart-count></span>
+            </a>
+            <button
+              class="header-toggle"
+              type="button"
+              aria-label="Toggle navigation"
+              data-header-toggle
+            >
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="page-main">
+        <div class="container">
+          <header class="section-header">
+            <div>
+              <div class="eyebrow">Checkout</div>
+              <h1 class="section-title">Details & delivery</h1>
+            </div>
+          </header>
+
+          <section class="section cart-layout">
+            <form class="cart-items form-grid" data-checkout-form>
+              <div class="section-subtitle">Contact</div>
+              <div class="form-row">
+                <label for="checkout-email">Email address</label>
+                <input
+                  type="email"
+                  id="checkout-email"
+                  name="email"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+              <div class="checkbox-row">
+                <input type="checkbox" id="checkout-news" />
+                <label for="checkout-news">
+                  I agree to receive email updates about new work and studio sales.
+                </label>
+              </div>
+
+              <div class="section-subtitle mt-md">Shipping</div>
+              <div class="form-grid">
+                <div class="form-row">
+                  <label for="checkout-name">Full name</label>
+                  <input
+                    type="text"
+                    id="checkout-name"
+                    name="name"
+                    required
+                    autocomplete="name"
+                  />
+                </div>
+                <div class="form-row">
+                  <label for="checkout-address">Address</label>
+                  <input
+                    type="text"
+                    id="checkout-address"
+                    name="address"
+                    required
+                    autocomplete="street-address"
+                  />
+                </div>
+                <div class="form-row">
+                  <label for="checkout-city">City</label>
+                  <input
+                    type="text"
+                    id="checkout-city"
+                    name="city"
+                    required
+                    autocomplete="address-level2"
+                  />
+                </div>
+                <div class="form-row">
+                  <label for="checkout-region">State / region</label>
+                  <input
+                    type="text"
+                    id="checkout-region"
+                    name="region"
+                    autocomplete="address-level1"
+                  />
+                </div>
+                <div class="form-row">
+                  <label for="checkout-postal">Postal code</label>
+                  <input
+                    type="text"
+                    id="checkout-postal"
+                    name="postal"
+                    required
+                    autocomplete="postal-code"
+                  />
+                </div>
+                <div class="form-row">
+                  <label for="checkout-country">Country</label>
+                  <input
+                    type="text"
+                    id="checkout-country"
+                    name="country"
+                    required
+                    autocomplete="country"
+                    value="United States"
+                  />
+                </div>
+              </div>
+
+              <div class="section-subtitle mt-md">Payment</div>
+              <p class="summary-note">
+                In a live store, this step would send your order details to a secure payment
+                provider like Stripe or PayPal. For this demo, clicking Complete purchase will
+                simulate a successful order.
+              </p>
+              <button class="btn btn-primary" type="submit">Complete purchase</button>
+            </form>
+
+            <aside class="cart-summary">
+              <div class="section-subtitle">Order summary</div>
+              <div class="mt-md" data-checkout-summary></div>
+            </aside>
+          </section>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-top">
+            <div>
+              <div class="logo">Your Name Studio</div>
+              <p class="mt-sm muted">
+                Contemporary paintings, prints, and digital work for collectors and quiet
+                maximalists.
+              </p>
+            </div>
+            <nav class="footer-nav" aria-label="Footer">
+              <a href="shop.html">Shop</a>
+              <a href="collections.html">Collections</a>
+              <a href="about.html">About</a>
+              <a href="contact.html">Contact</a>
+              <a href="faq.html">FAQ</a>
+              <a href="policies.html#shipping">Shipping</a>
+              <a href="policies.html#returns">Returns</a>
+              <a href="policies.html#privacy">Privacy</a>
+            </nav>
+          </div>
+          <div class="footer-bottom">
+            <span>© <span id="year"></span> Your Name Studio. All rights reserved.</span>
+            <span>Prices in PKR · Secure checkout via your chosen provider.</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
+

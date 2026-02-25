@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Order Confirmation – Your Name Studio</title>
+    <meta
+      name="description"
+      content="Thank you for your order from Your Name Studio."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="order-confirmation">
+    <div class="page">
+      <header class="site-header" aria-label="Main">
+        <div class="site-header-inner">
+          <a href="index.html" class="logo">Your Name Studio</a>
+          <nav class="site-nav" data-site-nav aria-label="Primary">
+            <a href="shop.html">Shop</a>
+            <a href="collections.html">Collections</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Commissions</a>
+            <a href="faq.html">FAQ</a>
+          </nav>
+          <div class="header-actions">
+            <a href="cart.html" class="cart-link" aria-label="View cart">
+              <span aria-hidden="true">🛒</span>
+              <span class="cart-count" data-cart-count></span>
+            </a>
+            <button
+              class="header-toggle"
+              type="button"
+              aria-label="Toggle navigation"
+              data-header-toggle
+            >
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="page-main">
+        <div class="container">
+          <section class="section">
+            <div class="not-found">
+              <h1>Thank you for your order</h1>
+              <p>
+                A confirmation email with your order details is on its way. If you purchased a
+                digital artwork, you’ll receive your download links in that email.
+              </p>
+              <p class="muted">
+                This demo page simulates a successful checkout. When connected to a payment
+                provider, this is where customers will land after payment.
+              </p>
+              <a href="shop.html" class="btn btn-primary mt-md">Continue shopping</a>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-top">
+            <div>
+              <div class="logo">Your Name Studio</div>
+              <p class="mt-sm muted">
+                Contemporary paintings, prints, and digital work for collectors and quiet
+                maximalists.
+              </p>
+            </div>
+            <nav class="footer-nav" aria-label="Footer">
+              <a href="shop.html">Shop</a>
+              <a href="collections.html">Collections</a>
+              <a href="about.html">About</a>
+              <a href="contact.html">Contact</a>
+              <a href="faq.html">FAQ</a>
+              <a href="policies.html#shipping">Shipping</a>
+              <a href="policies.html#returns">Returns</a>
+              <a href="policies.html#privacy">Privacy</a>
+            </nav>
+          </div>
+          <div class="footer-bottom">
+            <span>© <span id="year"></span> Your Name Studio. All rights reserved.</span>
+            <span>Prices in PKR · Secure checkout via your chosen provider.</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
+

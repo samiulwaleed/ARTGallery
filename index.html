@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Art Gallery – Contemporary Artwork by Your Name</title>
+    <meta
+      name="description"
+      content="Original paintings, limited edition prints, and digital artworks by Your Name. Shop curated collections, discover new work, and commission bespoke art."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="home">
+    <div class="page">
+      <header class="site-header" aria-label="Main">
+        <div class="site-header-inner">
+          <a href="index.html" class="logo">Your Name Studio</a>
+          <nav class="site-nav" data-site-nav aria-label="Primary">
+            <a href="shop.html">Shop</a>
+            <a href="collections.html">Collections</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Commissions</a>
+            <a href="faq.html">FAQ</a>
+          </nav>
+          <div class="header-actions">
+            <a href="cart.html" class="cart-link" aria-label="View cart">
+              <span aria-hidden="true">🛒</span>
+              <span class="cart-count" data-cart-count></span>
+            </a>
+            <button
+              class="header-toggle"
+              type="button"
+              aria-label="Toggle navigation"
+              data-header-toggle
+            >
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="page-main">
+        <section class="hero">
+          <div class="container">
+            <div class="hero-grid">
+              <div>
+                <p class="hero-copy-eyebrow">Contemporary art for lived-in spaces</p>
+                <h1 class="hero-title">
+                  Quiet, cinematic paintings<br />
+                  and prints for everyday walls.
+                </h1>
+                <p class="hero-subtitle">
+                  Original paintings, limited edition prints, and digital artworks inspired by
+                  night walks, rain-slicked streets, and the spaces in between.
+                </p>
+                <div class="hero-actions">
+                  <a href="shop.html" class="btn btn-primary">Shop artwork</a>
+                  <a href="collections.html" class="btn btn-secondary">Explore collections</a>
+                </div>
+                <p class="tagline-small">
+                  Ships from the United States · Prices in PKR with USD estimates.
+                </p>
+              </div>
+              <div class="hero-art-frame" aria-hidden="true">
+                <div class="hero-art-inner"></div>
+                <div class="hero-badge">
+                  New works · Limited editions
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <div class="eyebrow">Featured works</div>
+                <h2 class="section-title">Collector favorites</h2>
+              </div>
+              <a href="shop.html" class="section-subtitle">View all artwork →</a>
+            </div>
+            <div data-home-featured-grid></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <div class="eyebrow">Collections</div>
+                <h2 class="section-title">Stories in series</h2>
+              </div>
+              <a href="collections.html" class="section-subtitle">Explore all collections →</a>
+            </div>
+            <div data-home-collections></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container two-column">
+            <div>
+              <div class="eyebrow">About the artist</div>
+              <h2 class="section-title">Light, memory, and quiet drama</h2>
+              <p class="prose">
+                Your Name is a contemporary artist based in the United States whose work explores
+                the way light pools on wet streets, glows through windows, and hangs in the air
+                just before the night fully settles in.
+              </p>
+              <p class="prose">
+                Each piece is designed to live with you for years—archival materials, thoughtful
+                framing options, and limited editions that keep your walls from feeling like
+                everyone else’s feed.
+              </p>
+              <a href="about.html" class="btn btn-secondary mt-md">Read full bio</a>
+            </div>
+            <div>
+              <div class="eyebrow">Stay in the loop</div>
+              <h2 class="section-title">New work, rarely</h2>
+              <p class="prose">
+                Get first access to new originals, small-batch prints, and studio sales. No
+                spam—just art, a few times a season.
+              </p>
+              <form class="form-grid" action="#" method="post" onsubmit="event.preventDefault(); showToast('Subscribed – check your email soon.');">
+                <div class="form-row">
+                  <label for="newsletter-email">Email address</label>
+                  <input
+                    type="email"
+                    id="newsletter-email"
+                    name="email"
+                    required
+                    autocomplete="email"
+                  />
+                </div>
+                <div class="checkbox-row">
+                  <input type="checkbox" id="newsletter-consent" required />
+                  <label for="newsletter-consent">
+                    I agree to receive email updates and understand I can unsubscribe at any time.
+                  </label>
+                </div>
+                <button class="btn btn-primary" type="submit">Join newsletter</button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-top">
+            <div>
+              <div class="logo">Your Name Studio</div>
+              <p class="mt-sm muted">
+                Contemporary paintings, prints, and digital work for collectors and quiet
+                maximalists.
+              </p>
+            </div>
+            <nav class="footer-nav" aria-label="Footer">
+              <a href="shop.html">Shop</a>
+              <a href="collections.html">Collections</a>
+              <a href="about.html">About</a>
+              <a href="contact.html">Contact</a>
+              <a href="faq.html">FAQ</a>
+              <a href="policies.html#shipping">Shipping</a>
+              <a href="policies.html#returns">Returns</a>
+              <a href="policies.html#privacy">Privacy</a>
+            </nav>
+          </div>
+          <div class="footer-bottom">
+            <span>© <span id="year"></span> Your Name Studio. All rights reserved.</span>
+            <span>Prices in PKR · Secure checkout via your chosen provider.</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
+
